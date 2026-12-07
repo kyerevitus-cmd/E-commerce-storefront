@@ -462,5 +462,7 @@ checkoutForm.addEventListener("submit", (event) => {
 });
 
 /* ---- Kick things off ----------------------------------------------------- */
+console.count("renderProducts"); // Graduate Extension: cart clicks must not raise this
 loadProducts();
+console.count("cart.render"); // Graduate Extension: should rise on every cart change
 cart.render(); // shows "Your cart is empty" immediately, before anything is added
